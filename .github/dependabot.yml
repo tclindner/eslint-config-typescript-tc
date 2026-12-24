@@ -10,12 +10,9 @@ updates:
         - "eslint"
         - "eslint-plugin-*"
         - "@eslint/*"
+        - "@vitest/eslint-plugin"
         - "typescript-eslint"
         - "eslint-config-*"
-    jest-dependencies:
-      patterns:
-        - "jest"
-        - "@jest/*"
     npm-package-json-lint-dependencies:
       patterns:
         - "npm-package-json-lint"
