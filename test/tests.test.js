@@ -1,7 +1,8 @@
+import {describe, test, expect} from 'vitest';
 import {ESLint} from 'eslint';
 import {fileURLToPath} from 'node:url';
 import path from 'node:path';
-import eslintConfig from '../index';
+import eslintConfig from '../index.js';
 
 const dirname = path.dirname(fileURLToPath(import.meta.url));
 

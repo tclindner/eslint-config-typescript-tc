@@ -31,7 +31,7 @@ This will:
 
 This will:
 
-* run all of the jest tests
+* run all of the Vitest tests
 
 ## Code guidelines
 
