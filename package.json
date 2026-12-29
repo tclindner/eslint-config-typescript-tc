@@ -38,7 +38,7 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@vitest/eslint-plugin": "1.6.28",
+    "@vitest/eslint-plugin": "1.6.29",
     "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
     "eslint-config-tc": "29.0.0",
